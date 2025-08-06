@@ -1,0 +1,6 @@
+
+langchain-core==0.1.42
+langchain-openai==0.1.7
+langchain-groq==0.3.7
+streamlit==1.35.0
+python-dotenv==1.0.1
